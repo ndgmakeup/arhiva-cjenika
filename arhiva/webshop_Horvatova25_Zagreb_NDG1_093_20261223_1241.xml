@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik trgovac="NDG makeup / BrushBlender&amp;co." datum_i_vrijeme="22.11.2026 13:44" valuta="EUR"><stavka vrsta="proizvod">
+<cjenik trgovac="NDG makeup / BrushBlender&amp;co." datum_i_vrijeme="23.12.2026 12:41" valuta="EUR"><stavka vrsta="proizvod">
+    <naziv>Makeup blender</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>Sapun za pranje spužvica i četkica - 60 gr</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>10.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">10.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>Sapun za pranje spužvica i četkica - 100 gr</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>14.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">14.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
     <naziv>Parcijalne trepavice 8-12mm - 8mm 10p rijeđe</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -88,72 +121,6 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>Sapun za pranje spužvica i četkica - 60 gr</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>10.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">10.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>Sapun za pranje spužvica i četkica - 100 gr</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>14.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">14.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>E5 četkica za oči</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>E6 četkica za oči</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>E7 četkica za oči</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>E8 četkica za oči</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
     <naziv>Spray cleaner - 100 ml</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -185,16 +152,38 @@
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.9.2026.">28.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>E4 četkica za oči</naziv>
+    <naziv>E5 četkica za oči</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
     <jedinica_mjere></jedinica_mjere>
     <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>4.0</maloprodajna_cijena_eur>
+    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">4.0</sidrena_cijena_eur>
+    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>E7 četkica za oči</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>E6 četkica za oči</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
@@ -209,6 +198,39 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
+    <naziv>E4 četkica za oči</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>4.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">4.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>L1 četkica za usne</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>5.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">5.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>E10 spoolie za obrve i kosa četkica</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>5.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">5.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
     <naziv>Parcijalne trepavice dramatic</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -220,7 +242,7 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>E3 četkica za oči</naziv>
+    <naziv>E1 četkica za oči</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
     <jedinica_mjere></jedinica_mjere>
@@ -231,7 +253,7 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>E1 četkica za oči</naziv>
+    <naziv>E3 četkica za oči</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
     <jedinica_mjere></jedinica_mjere>
@@ -264,17 +286,6 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>Parcijalne trepavice &quot;not so dramatic&quot;</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>7.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">7.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
     <naziv>F3 četkica za lice</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -283,28 +294,6 @@
     <maloprodajna_cijena_eur>10.0</maloprodajna_cijena_eur>
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">10.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>E10 spoolie za obrve i kosa četkica</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>5.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">5.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>L1 četkica za usne</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>5.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">5.0</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
@@ -352,25 +341,14 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>Beauty Pouch</naziv>
+    <naziv>Parcijalne trepavice &quot;not so dramatic&quot;</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
     <jedinica_mjere></jedinica_mjere>
     <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>9.99</maloprodajna_cijena_eur>
+    <maloprodajna_cijena_eur>7.0</maloprodajna_cijena_eur>
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">9.99</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>Bridal glam</naziv>
-    <sifra>learnworlds_bridal-glam</sifra>
-    <marka>LearnWorlds</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>25.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">25.0</sidrena_cijena_eur>
+    <sidrena_cijena_eur datum="10.09.2026.">7.0</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
@@ -382,6 +360,28 @@
     <maloprodajna_cijena_eur>10.0</maloprodajna_cijena_eur>
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">10.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>Beauty Pouch</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>9.99</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">9.99</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>Bridal glam (dostupna za gledanje do 31.12.2026.)</naziv>
+    <sifra>learnworlds_bridal-glam</sifra>
+    <marka>LearnWorlds</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>25.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">25.0</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
@@ -397,17 +397,6 @@
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>Brush guard - mrežice za kistove</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>4.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">4.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>Pamučni štapići</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
     <jedinica_mjere></jedinica_mjere>
@@ -440,6 +429,28 @@
     <barkod></barkod>
     <dostupnost>nedostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
+    <naziv>Pamučni štapići</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>4.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">4.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>1. online edukacija- bronzy full glam (dostupna za gledanje do 31.12.2026)</naziv>
+    <sifra>learnworlds_bronzyfullglam</sifra>
+    <marka>LearnWorlds</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>25.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">25.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>dostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
     <naziv>Četkica za čiščenje trepavica</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -448,17 +459,6 @@
     <maloprodajna_cijena_eur>1.5</maloprodajna_cijena_eur>
     <poseban_oblik_prodaje naziv="Sniženje">da</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">1.5</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>1. online edukacija- bronzy full glam</naziv>
-    <sifra>learnworlds_bronzyfullglam</sifra>
-    <marka>LearnWorlds</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>25.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">25.0</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
@@ -482,7 +482,7 @@
     <poseban_oblik_prodaje naziv="Sniženje">da</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">70.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>Set od 11 četkica za oči</naziv>
     <sifra></sifra>
@@ -493,7 +493,7 @@
     <poseban_oblik_prodaje naziv="Sniženje">da</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">40.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>Set blenderica za oči</naziv>
     <sifra></sifra>
@@ -504,7 +504,18 @@
     <poseban_oblik_prodaje naziv="Sniženje">da</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">20.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
+  </stavka><stavka vrsta="proizvod">
+    <naziv>E8 četkica za oči</naziv>
+    <sifra></sifra>
+    <marka>ndg makeup</marka>
+    <jedinica_mjere></jedinica_mjere>
+    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
+    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
+    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
+    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
+    <barkod></barkod>
+    <dostupnost>nedostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>Set preciznih četkica za oči</naziv>
     <sifra></sifra>
@@ -548,7 +559,7 @@
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">14.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>BUNDLE BrushBlender&amp;co. sapun + makeup blender - 100 gr</naziv>
     <sifra></sifra>
@@ -581,7 +592,7 @@
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">36.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>BUNDLE BrushBlender&amp;co. SPRAY CLEANER + SAPUN - 100 gr / 250 ml</naziv>
     <sifra></sifra>
@@ -647,7 +658,7 @@
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">42.0</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>BUNDLE BrushBlender&amp;co. SPRAY CLEANER + SAPUN + BLENDER - 100 gr / 250 ml</naziv>
     <sifra></sifra>
@@ -680,7 +691,7 @@
     <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
     <sidrena_cijena_eur datum="10.09.2026.">23.99</sidrena_cijena_eur>
     <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>BUNDLE BrushBlender&amp;co. SPRAY CLEANER + SAPUN + BLENDER - 100 gr / 100 ml</naziv>
     <sifra></sifra>
@@ -759,17 +770,6 @@
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
-    <naziv>Makeup blender</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>6.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">6.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
     <naziv>Dodatni štapići za mixer</naziv>
     <sifra></sifra>
     <marka>ndg makeup</marka>
@@ -780,17 +780,6 @@
     <sidrena_cijena_eur datum="10.09.2026.">1.5</sidrena_cijena_eur>
     <barkod></barkod>
     <dostupnost>dostupno</dostupnost>
-  </stavka><stavka vrsta="proizvod">
-    <naziv>Jednokratni aplikatori za maskaru/obrve</naziv>
-    <sifra></sifra>
-    <marka>ndg makeup</marka>
-    <jedinica_mjere></jedinica_mjere>
-    <cijena_za_jedinicu_mjere_eur></cijena_za_jedinicu_mjere_eur>
-    <maloprodajna_cijena_eur>7.0</maloprodajna_cijena_eur>
-    <poseban_oblik_prodaje naziv="">ne</poseban_oblik_prodaje>
-    <sidrena_cijena_eur datum="10.09.2026.">7.0</sidrena_cijena_eur>
-    <barkod></barkod>
-    <dostupnost>nedostupno</dostupnost>
   </stavka><stavka vrsta="proizvod">
     <naziv>Y češljić</naziv>
     <sifra></sifra>
